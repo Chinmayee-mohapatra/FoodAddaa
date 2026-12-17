@@ -1,0 +1,7 @@
+{
+  "/api/swiggy": {
+    "target": "https://www.swiggy.com",
+    "changeOrigin": true,
+    "pathRewrite": { "^/api/swiggy": "/dapi" }
+  }
+}

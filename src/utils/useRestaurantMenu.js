@@ -9,11 +9,8 @@ const useRestaurantMenu = (resID) => {
   }, []);
 
   const fetchData = async () => {
-    const data = await fetch(MENU_API + resID, {
-      headers: {
-        "x-cors-api-key": "temp_376ff21bd9ebc092716968dedbb95ad5",
-      },
-    });
+    const data = await fetch(MENU_API + resID
+    );
     const json = await data.json();
     setResInfo(json.data);
   };

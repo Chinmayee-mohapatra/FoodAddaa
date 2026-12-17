@@ -31,12 +31,7 @@ const Body = () => {
         lat +
         "&lng=" +
         lng +
-        "&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING",
-      {
-        headers: {
-          "x-cors-api-key": "temp_376ff21bd9ebc092716968dedbb95ad5",
-        },
-      }
+        "&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING"
     );
 
     const json = await data.json();
