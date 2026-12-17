@@ -4,3 +4,5 @@
 /coverage
 notes.txt
 /.firebase
+.vercel
+.env*
