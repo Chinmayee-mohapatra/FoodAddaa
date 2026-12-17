@@ -4,10 +4,10 @@ const locationSlice = createSlice({
   name: "location",
   initialState: {
     userLocation: JSON.parse(localStorage.getItem("UserLocation")) || {
-      city: "Hyderabad",
+      city: "Delhi",
       lat: 28.7040592,
       lng: 77.10249019999999,
-      address: "Hyderabad, Telangana, India",
+      address: "Delhi, India",
     },
   },
   reducers: {

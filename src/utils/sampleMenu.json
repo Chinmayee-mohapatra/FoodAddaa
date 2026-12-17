@@ -1,0 +1,698 @@
+{
+ "cards": [
+  {
+   "card": {
+    "card": {
+     "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+     "info": {
+      "id": "12046",
+      "name": "Subway",
+      "areaName": "Himayatnagar",
+      "cuisines": [
+       "Salads",
+       "Snacks"
+      ],
+      "costForTwoMessage": "₹350 for two",
+      "avgRating": 4,
+      "totalRatingsString": "10K+ ratings",
+      "feeDetails": {
+       "message": "Delivery fee depends on distance"
+      }
+     }
+    }
+   }
+  },
+  {
+   "groupedCard": {
+    "cardGroupMap": {
+     "REGULAR": {
+      "cards": [
+       {
+        "card": {
+         "card": {
+          "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+          "title": "Recommended",
+          "itemCards": [
+           {
+            "card": {
+             "info": {
+              "id": "118940784",
+              "name": "Paneer Achari",
+              "price": 26900,
+              "defaultPrice": 26900,
+              "description": "Multigrain toasted Sub with chunks of paneer, achari mayo, pickled onion, capsicum, tomato and chilli mayo. Serving size - 240 g/ 589 kcal. Allergens - Contains wheat, rye, barley, oats, milk & soy.",
+              "imageId": "b33b19910a5f966e3afe9149b0326f88",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "118940825",
+              "name": "Chilli Cheese",
+              "price": 26900,
+              "defaultPrice": 26900,
+              "description": "Multigrain, 2-cheese toasted sub with herby aloo patty, jalapeño, onion & capsicum with chilli mayo. Serving size - 284 g/ 678 kcal. Allergens - Contains wheat, rye, barley, oats, milk & soy.",
+              "imageId": "c6b1c34fc51dc5f268ea14834569fb7d",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "118940890",
+              "name": "Pepper Chicken",
+              "price": 29900,
+              "defaultPrice": 29900,
+              "description": "A flavourful toasted sub loaded with capsicum, olives & jalapeños. This warm sandwich has juicy black pepper chicken paired with creamy Italian sauce and white Italian bread as the base. Requires no customization. Serving size - 189 g/359 kcal. Allergens - Contains wheat, rye, barley, oats, milk, nuts & soy.",
+              "imageId": "9ea89694742bcf4193170f356c303f03",
+              "itemAttribute": {
+               "vegClassifier": "NONVEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "118940831",
+              "name": "Chicken Tikka Achari",
+              "price": 26900,
+              "defaultPrice": 26900,
+              "description": "Multigrain toasted sub with Tandoori Chicken, achari mayo, pickled onion, capsicum and tomato, topped  with chilli mayo for an extra kick. Serving size - 240 g/ 520 kcal. Allergens - Contains wheat, rye, barley, oats, milk & soy.",
+              "imageId": "c1086fc260449f7fc5ce31a3b1618d68",
+              "itemAttribute": {
+               "vegClassifier": "NONVEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "118940778",
+              "name": "Spicy Chick'n Cheese",
+              "price": 29900,
+              "defaultPrice": 29900,
+              "description": "Multigrain, 2-cheese toasted sub with chicken slice, jalapeño, onion, capsicum and chilli mayo. Serving size - 304 g/ 663 kcal. Allergens - Contains wheat, rye, barley, oats, milk & soy.",
+              "imageId": "c996e60b0f48a063ea94b14313d5a956",
+              "itemAttribute": {
+               "vegClassifier": "NONVEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "118940836",
+              "name": "Great American BBQ",
+              "price": 30900,
+              "defaultPrice": 30900,
+              "description": "Multigrain toasted sub with chicken pepperoni, chicken slice, smoked chicken strips, onion, pickle, capsicum, eggless mayo and barbecue sauce. Serving size - 253 g/ 539 kcal. Allergens - Contains wheat, rye, barley, oats, milk & soy.",
+              "imageId": "00d08fc6f6b05ccbc092cea7d111b648",
+              "itemAttribute": {
+               "vegClassifier": "NONVEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "118940853",
+              "name": "Crunchy Mexican Combo",
+              "price": 31900,
+              "description": "Combo of your favourite Hotseller Sub and choice of drink.",
+              "imageId": "bb085c5d4b215701762f23fdebef8ef0",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "118940857",
+              "name": "Italian Pesto Combo",
+              "price": 32900,
+              "description": "Combo of your favourite Hotseller Sub and choice of drink.",
+              "imageId": "0e7429def88767228e53964fb7b688ca",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           }
+          ]
+         }
+        }
+       },
+       {
+        "card": {
+         "card": {
+          "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+          "title": "Sandwiches",
+          "itemCards": [
+           {
+            "card": {
+             "info": {
+              "id": "104422052",
+              "name": "Egg & Cheese Sandwich",
+              "price": 17900,
+              "defaultPrice": 17900,
+              "description": "Serves 1 | A classic for a reason. Our egg and cheese is simply delicious. Enjoy high protein fluffy egg omelet with cheese. Try it toasted - It's unbeatable. Serving size : 15 cm - 154 g / 366 kcal , 30 cm - 308 g / 732 kcal. Allergens - Contains wheat, rye, barley, oats, egg, milk, soy. Values include multigrain bread and American Cheese.",
+              "imageId": "sej4xnxeaii1xlyxfxvw",
+              "itemAttribute": {
+               "vegClassifier": "NONVEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094877",
+              "name": "Aloo Patty Sandwich",
+              "price": 20900,
+              "defaultPrice": 20900,
+              "description": "Serves 1 | Aloo patty seasoned with special herbs and spices, paired with your choice of nutritious veggies, on a freshly baked bread. Serving size : 15 cm - 219 g / 337 kcal , 30 cm - 438 g / 674 kcal , Allergens - Contains wheat, rye, barley, oats. Values include multigrain bread, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "vapcnnn6xoqwfoz3fsrz",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094879",
+              "name": "Corn & Peas Sandwich",
+              "price": 20900,
+              "defaultPrice": 20900,
+              "description": "Serves 1 | A delicious assortment of green peas, golden corn and diced carrots, dressed with a creamy mixture of eggless mayo sauce, and served on your favourite bread. Serving size : 15 cm - 219 g / 359 kcal , 30 cm - 438 g / 718 kcal. Allergens - Contains wheat, rye, barley, oats, milk. Values include multigrain bread, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "vbm0zd4clcudhr8kieyn",
+              "itemAttribute": {
+               "vegClassifier": null
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094880",
+              "name": "Hara Bhara Patty Sandwich",
+              "price": 22900,
+              "defaultPrice": 22900,
+              "description": "Serves 1 | The goodness of a nutritious spinach and green peas based kebab combined with your favourite veggies and sauces served on a bread of your choice. Serving size : 15 cm - 221 g / 391 kcal , 30 cm - 442 g / 782 kcal. Allergens - Contains wheat, rye, barley, oats, soy. Values include multigrain bread, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "vedu6vn6zgtbfk9bggtv",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094881",
+              "name": "Mexican Patty Sandwich",
+              "price": 22900,
+              "defaultPrice": 22900,
+              "description": "Serves 1 | A refreshing filling of red and black kidney beans patty topped with aromatic seasoning along with your choice of veggies and sauces served on a freshly baked bread. Serving size : 15 cm - 221 g / 379 kcal , 30 cm - 442 g / 758 kcal. Allergens -Contains wheat, rye, barley, oats. Values include multigrain bread, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "ifrqxvdx0codj6e6afqr",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094882",
+              "name": "Tangy Paneer Tikka Sandwich",
+              "price": 25900,
+              "defaultPrice": 25900,
+              "description": "Serves 1 | A tangy twist to your favourite cheese cubes marinated in tandoori sauce for a spicy, smoky flavour combined with your choice of veggies and sauces, served on a freshly baked bread. Serving size : 15 cm - 224 g / 410 kcal , 30 cm - 448 g / 820 kcal. Allergens - Contains wheat, rye, barley, oats, milk, soy. Values include multigrain bread, lettuce, tomatoes, onions, green peppers, and cucumbers.",
+              "imageId": "foahfvdyjahz4c0h84ou",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094890",
+              "name": "Tandoori Tofu Sandwich",
+              "price": 25900,
+              "defaultPrice": 25900,
+              "description": "Serves 1 | Soft diced tofu marinated with tandoori sauce, spices and condiments, cooked in an oven. Served with a choice of nutritious veggies on your favourite bread. Serving size : 15 cm - 224 g / 356 kcal , 30 cm - 448 g / 712 kcal. Allergens - Contains wheat, rye, barley, oats, milk, soy. Values include multigrain bread, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "nzeegsl6wlqyijo2ub8y",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094893",
+              "name": "Veg Shammi Sandwich",
+              "price": 22900,
+              "defaultPrice": 22900,
+              "description": "Serves 1 | Experience authentic flavours with kebab made of lentils and enriched with mouth-watering hints of garlic and onion accompanied by nutritious veggies, in your favourite bread. Serving size : 15 cm - 224 g / 365 kcal , 30 cm - 448 g / 730 kcal. Allergens - Contains wheat, rye, barley, oats, soy. Values include multigrain bread, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "ym6swckdq8jx4rifqqvc",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           }
+          ]
+         }
+        }
+       },
+       {
+        "card": {
+         "card": {
+          "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+          "title": "Salads",
+          "itemCards": [
+           {
+            "card": {
+             "info": {
+              "id": "2157083",
+              "name": "Corn & Peas Salad",
+              "price": 27900,
+              "description": "Serves 1 | Experience a symphony of colours with the corn and peas salad. Green peas, golden corn and diced carrots, all held together with a smooth and creamy eggless mayonnaise sauce. Serving size : 328 g / 169 kcal. Allergens - Contains milk. Values include lettuce, tomatoes, green peppers, cucumbers, onions and olives.  Values do not include salad dressing or croutons, unless noted.",
+              "imageId": "tummkh3izaotrutlavn5",
+              "itemAttribute": {
+               "vegClassifier": null
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "2157080",
+              "name": "Aloo Patty Salad",
+              "price": 27900,
+              "description": "Serves 1 | Everything but the bread! A combination of perfectly blended aloo patty, tasty veggies and a lip-smacking dressing. Serving size : 328 g / 146 kcal. Allergens - NA. Values include lettuce, tomatoes, green peppers, cucumbers, onions and olives.  Values do not include salad dressing or croutons, unless noted.",
+              "imageId": "tummkh3izaotrutlavn5",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "112042423",
+              "name": "Veggie Delite® Salad",
+              "price": 27900,
+              "description": "Serves 1 | Enjoy the simpler things, the veggie delite salad is simply delish. A pile of your favourite veggies, finished with the dressing of your choice. Nutritious. Delicious. All for you. Serving size : 273 g / 52 kcal. Allergens - NA. Values include lettuce, tomatoes, green peppers, cucumbers, onions and olives.  Values do not include salad dressing or croutons, unless noted.",
+              "imageId": "tummkh3izaotrutlavn5",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "51487550",
+              "name": "Tandoori Tofu Salad",
+              "price": 29900,
+              "description": "Serves 1 | Have something unique. Have the tandoori tofu salad. Soft tofu flavoured with tandoori marinade & cooked in the oven, paired with your favourite veggies and a wonderful dressing. Serving size : 333 g / 166 kcal. Allergens - Contains milk, soy. Values include lettuce, tomatoes, green peppers, cucumbers, onions and olives.  Values do not include salad dressing or croutons, unless noted.",
+              "imageId": "tummkh3izaotrutlavn5",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "12607802",
+              "name": "Veg Shammi Kebab Salad",
+              "price": 27900,
+              "description": "Serves 1 | Experience authentic Indian flavours with the veg shammi kebab salad. A delicious kebab made of lentils & aromatic spices combined with veggies and your favourite dressing. Serving size : 333 g / 175 kcal. Allergens - Contains soy. Values include lettuce, tomatoes, green peppers, cucumbers, onions and olives.  Values do not include salad dressing or croutons, unless noted.",
+              "imageId": "tummkh3izaotrutlavn5",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "2157081",
+              "name": "Tangy Paneer Tikka Salad",
+              "price": 29900,
+              "description": "Serves 1 | Want a familiar taste taken up a notch? Try the Tangy Paneer Salad. Perfectly cooked spicy, tangy paneer combined with fresh veggies and a dressing of your choice. Serving size : 333 g / 220 kcal. Allergens - Contains milk, soy. Values include lettuce, tomatoes, green peppers, cucumbers, onions, and olives. Values do not include salad dressing or croutons, unless noted.",
+              "imageId": "tummkh3izaotrutlavn5",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094973",
+              "name": "Chicken Meatball Salad",
+              "price": 31900,
+              "description": "Serves 1 | The chicken meatball salad is the ultimate craving crusher. Authentic Indian meatballs sitting on a bed of your favourite veggies along with your favourite dressing. Serving size : 333 g / 189 kcal. Allergens - Contains wheat, milk, soy. Values include lettuce, tomatoes, green peppers, cucumbers, onions and olives.  Values do not include salad dressing or croutons, unless noted.",
+              "imageId": "tummkh3izaotrutlavn5",
+              "itemAttribute": {
+               "vegClassifier": "NONVEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "118940790",
+              "name": "Spinach'n Cheese Patty Salad",
+              "price": 27900,
+              "description": "Want to go green, then go for the spinach'n cheese salad. A spinach, peas & cottage cheese based patty combined with the variety of veggies, and topped with your favourite dressing. Serving+D7 size : 425 g / 409 kcal. Allergens - Contains wheat, soy. Values include lettuce, tomatoes, green peppers, cucumbers, onions and olives. Values do not include salad dressing or croutons, unless noted.",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           }
+          ]
+         }
+        }
+       },
+       {
+        "card": {
+         "card": {
+          "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+          "title": "Signature Wraps",
+          "itemCards": [
+           {
+            "card": {
+             "info": {
+              "id": "112042431",
+              "name": "Veggie Delite® Signature Wrap",
+              "price": 27900,
+              "description": "Serves 1 | A wholesome wrap that gives you double portion of nutritious veggies you love, with the best of sauces, packed inside a tortilla of your choice. Serving size : 181 g / 287 kcal. Allergens - Contains wheat, barley, oats. Values include 11.5\"\" multigrain wrap, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "xuudavtrz7yc8qtgf8yb",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094976",
+              "name": "Mexican Patty Signature Wrap",
+              "price": 27900,
+              "description": "Serves 1 | Enjoy this serving filled with double portion of Mexican patty you love, on a tortilla of your choice. Top it with your favourite veggies and sauces. Serving size : 295 g / 561 kcal. Allergens - Contains wheat, barley, oats. Values include 11.5\"\" multigrain wrap, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "ufyrwawz8evjbqdd1u8s",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094977",
+              "name": "Hara Bhara Patty Signature Wrap",
+              "price": 27900,
+              "description": "Serves 1 | Enjoy a wrap that is filled with double portion of nutritious and spicy spinach based kebabs. Topped with selected veggies and yummy sauces, packed inside a tortilla of your choice. Serving size : 295 g / 584 kcal. Allergens - Contains wheat, barley, oats, soy. Values include 11.5\"\" multigrain wrap, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "k30an1bqbmwqizqhp0rt",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094978",
+              "name": "Corn & Peas Signature Wrap",
+              "price": 27900,
+              "description": "Serves 1 | Not just colourful, but with double the filling. Double portion of nutritious green peas, golden corn, and diced carrots combined with a creamy eggless mayo sauces along with selected nutritious veggies and wrapped to perfection packed inside a tortilla of your choice. Serving size : 291 g / 521 kcal. Allergens - Contains wheat, barley, oats, milk. Values include 11.5\"\" multigrain wrap, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "nznamoxinjksfa1ddsh6",
+              "itemAttribute": {
+               "vegClassifier": null
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094979",
+              "name": "Aloo Patty Signature Wrap",
+              "price": 27900,
+              "description": "Serves 1 | Unique flavours that are truly one of a kind. Double portion of crispy aloo patty, topped with nutritious veggies and yummy sauces, packed inside a tortilla of your choice. Serving size : 291 g / 476 kcal. Allergens - Contains wheat, barley, oats. Values include 11.5\"\" multigrain wrap, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "v4dcgmkchyiz3qettteg",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094981",
+              "name": "Tandoori Tofu Signature Wrap",
+              "price": 29900,
+              "description": "Serves 1 | Get double portion of soft tofu marinated in tandoori sauces and cooked in an oven, combined with your choice of veggies, sauces, and wrapped inside a tortilla of your choice. Serving size : 301 g / 515 kcal. Allergens - Contains wheat, barley, oats, milk, soy. Values include 11.5\"\" multigrain wrap, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "xfe1d9kxwogw6xme1lch",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094982",
+              "name": "Veg Shammi Kebab Signature Wrap",
+              "price": 27900,
+              "description": "Serves 1 | Double your dose of daily goodness. Enjoy mouth-watering kebab made of lentils, paired with selected veggies and tasty sauces, packed inside a tortilla of your choice. Serving size : 301 g / 533 kcal. Allergens - Contains wheat, barley, oats, soy. Values include 11.5\"\" multigrain wrap, lettuce, tomatoes, onions, green peppers and cucumbers.",
+              "imageId": "t1o3liw6wakikxankcqg",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094983",
+              "name": "Tangy Paneer Tikka Signature Wrap",
+              "price": 29900,
+              "description": "Serves 1 | Double the yum with double portion of spicy, tangy paneer marinated in tandoori sauce, along with nutritious veggies and your favourite sauces, inside a tortilla of your choice. Serving size : 301 g / 623 kcal. Allergens - Contains wheat, barley, oats, milk, soy. Values include 11.5\" multigrain wrap, lettuce, tomatoes, onions, green peppers, and cucumbers.",
+              "imageId": "t1hde63v01yjas867ia1",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           }
+          ]
+         }
+        }
+       },
+       {
+        "card": {
+         "card": {
+          "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+          "title": "Sides",
+          "itemCards": [
+           {
+            "card": {
+             "info": {
+              "id": "96158545",
+              "name": "Veggie & Cheese Toastie",
+              "price": 9900,
+              "description": "Serves 1 | The perfect on-the-go snack, enriched with mozzarella cheese, jalapenos, onions, and capsicum - on a toasted bread. Serving size - 85 g/ 119 kcal. Allergens - Contains wheat, milk. Values include multigrain bread, lettuce, tomatoes, peppers, cucumber and onions without sauce, unless noted.",
+              "imageId": "k3z2qdw9ms1vouu059cr",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094995",
+              "name": "Veg Kebab [5 Pieces]",
+              "price": 12900,
+              "description": "Experience authentic flavours with a kebab made of lentils and enriched with mouth-watering hints of garlic and onion accompanied by nutritious veggies. Serving size - 100 g/ 205 kcal. Allergens - Contains soy.",
+              "imageId": "a5e334c2fb1165afc54883f7ca2afa38",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "104094996",
+              "name": "Chicken Meatballs [5 Pieces]",
+              "price": 13900,
+              "description": "Serves 1 | Authentic indian meatballs perfectly seasoned, spiced and served along with wholesome veggies. Serving size - 100 g/ 228 kcal. Allergens - Contains wheat, soy, milk.",
+              "imageId": "c4ea84c65deb5705321bf42f5770a4f4",
+              "itemAttribute": {
+               "vegClassifier": null
+              }
+             }
+            }
+           }
+          ]
+         }
+        }
+       },
+       {
+        "card": {
+         "card": {
+          "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+          "title": "Beverages",
+          "itemCards": [
+           {
+            "card": {
+             "info": {
+              "id": "125895389",
+              "name": "Coke 330ml Can",
+              "price": 6667,
+              "imageId": "210ce8741987e628d9dd4759cfdb0ed1",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "125895387",
+              "name": "Sprite 330ml Can",
+              "price": 6667,
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "125895388",
+              "name": "Thums Up 330ml Can",
+              "price": 6667,
+              "imageId": "368728e01f525c3adf17b722eece3558",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "125895359",
+              "name": "Thums Up 475ml Pet",
+              "price": 6667,
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "125895357",
+              "name": "Schweppes Water 500ml Pet",
+              "price": 6667,
+              "imageId": "cf669d5f29ed1c1d6a7e6bfffd7368fb",
+              "itemAttribute": {
+               "vegClassifier": "VEG"
+              }
+             }
+            }
+           }
+          ]
+         }
+        }
+       },
+       {
+        "card": {
+         "card": {
+          "@type": "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
+          "title": "Desserts",
+          "itemCards": [
+           {
+            "card": {
+             "info": {
+              "id": "58262777",
+              "name": "Double Dark Chunk Chocolate Cookie",
+              "price": 7500,
+              "description": "Tasty & chocolatey. Now enjoy your favourite double dark chocolate chunk cookie. Serving size : 50 g / 246 kcal. Allergens - Contains wheat, egg, soy.",
+              "itemAttribute": {
+               "vegClassifier": "NONVEG"
+              }
+             }
+            }
+           },
+           {
+            "card": {
+             "info": {
+              "id": "58262766",
+              "name": "Dark Chunk Chocolate Cookie",
+              "price": 7500,
+              "description": "Craving for chocolate, now enjoy your favourite dark chunk chocolate cookie.Serving size : 50 g / 242 kcal. Allergens - Contains wheat, egg, milk, soy.",
+              "itemAttribute": {
+               "vegClassifier": "NONVEG"
+              }
+             }
+            }
+           }
+          ]
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

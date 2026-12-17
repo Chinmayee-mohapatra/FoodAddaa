@@ -2,6 +2,9 @@
 // rewrite in production, .proxyrc.json in local dev), so no CORS proxy is needed.
 const SWIGGY_API = "/api/swiggy";
 
+// Old CORS proxy, no longer online (proxy.cors.sh does not resolve):
+// const CORS_POLICY = "https://proxy.cors.sh/";
+
 export const LOGIN_CDN_URL =
   "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,h_1340/Lunch1_vlksgq";
 
@@ -30,6 +33,8 @@ export const BODY_OFFER_BANNER =
 export const ITEMS_ICON =
   "https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_160,h_192/";
 
-export const LOCATION_API = `${SWIGGY_API}/misc/place-autocomplete?input=`;
-
-export const ADDRESS_API = `${SWIGGY_API}/misc/address-recommend?place_id=`;
+// Swiggy removed these location APIs (they return 404). Location search now
+// uses the city list in sampleLocations.js. Kept for reference:
+// export const LOCATION_API = `${SWIGGY_API}/misc/place-autocomplete?input=`;
+//
+// export const ADDRESS_API = `${SWIGGY_API}/misc/address-recommend?place_id=`;

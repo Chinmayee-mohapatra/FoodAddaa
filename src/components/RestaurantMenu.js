@@ -1,12 +1,13 @@
 import React, { useState } from "react";
 import Shimmer from "./Shimmer";
-import { useParams } from "react-router-dom";
+import { useLocation, useParams } from "react-router-dom";
 import useRestaurantMenu from "../utils/useRestaurantMenu";
 import OfferCard from "./OfferCard";
 import RestaurantCategory from "./RestaurantCategory";
 
 const RestaurantMenu = () => {
   const { resID } = useParams();
+  const location = useLocation();
 
   const resInfo = useRestaurantMenu(resID);
   console.log("Restaurant Information: ", resInfo);
@@ -20,6 +21,22 @@ const RestaurantMenu = () => {
 
   // const { offers } = resInfo?.cards[3]?.card?.card?.gridElements?.infoWithStyle;
 
+  // Find the restaurant info and menu cards by content rather than a fixed
+  // index: Swiggy moves them around, and the sample menu has fewer cards.
+  const menuInfo =
+    resInfo?.cards?.find((c) => c?.card?.card?.info)?.card?.card?.info || {};
+
+  // For the sample menu, show the clicked restaurant's own details
+  // (passed from the restaurant list) instead of the sample's.
+  const restaurantInfo = resInfo?.isSample
+    ? {
+        ...menuInfo,
+        ...location.state?.info,
+        costForTwoMessage:
+          location.state?.info?.costForTwo || menuInfo.costForTwoMessage,
+      }
+    : menuInfo;
+
   const {
     name,
     areaName,
@@ -28,13 +45,14 @@ const RestaurantMenu = () => {
     avgRating,
     totalRatingsString,
     feeDetails,
-  } = resInfo?.cards[2]?.card?.card?.info;
+  } = restaurantInfo;
 
-  const categories =
-    resInfo?.cards[5]?.groupedCard?.cardGroupMap?.REGULAR?.cards.filter(
+  const categories = resInfo?.cards
+    ?.find((c) => c?.groupedCard)
+    ?.groupedCard?.cardGroupMap?.REGULAR?.cards?.filter(
       (c) =>
         c?.card?.card?.["@type"] ===
-        "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory"
+        "type.googleapis.com/swiggy.presentation.food.v2.ItemCategory",
     );
 
   const handleCheckbox = (e) => {
@@ -47,9 +65,9 @@ const RestaurantMenu = () => {
         {/* left */}
         <div className="">
           <h1 className="text-xl text-bold tracking-wider">{name}</h1>
-          <p className="text-sm text-slate-600">{cuisines.join(", ")}</p>
+          <p className="text-sm text-slate-600">{cuisines?.join(", ")}</p>
           <p className="text-sm text-slate-600">{areaName}</p>
-          <p className="text-sm text-slate-600 pt-4">{feeDetails.message}</p>
+          <p className="text-sm text-slate-600 pt-4">{feeDetails?.message}</p>
         </div>
 
         {/* right */}
@@ -75,6 +93,11 @@ const RestaurantMenu = () => {
 
       <div className="w-full mt-4 border-t-2 border-dashed py-4">
         <h3 className="font-bold mb-3">{costForTwoMessage}</h3>
+        {resInfo?.isSample && (
+          <p className="text-sm text-orange-700">
+            Swiggy no longer shares live menus, so this is a sample menu.
+          </p>
+        )}
 
         {/* <div className="flex gap-3 overflow-hidden my-6">
           {offers &&

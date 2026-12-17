@@ -2,7 +2,8 @@ import React, { useRef, useState } from "react";
 import { useDispatch } from "react-redux";
 import { useLocationAPI } from "../../utils/useLocationAPI";
 import { CiLocationOn } from "react-icons/ci";
-import { ADDRESS_API } from "../../utils/constants";
+import { getLocationById } from "../../utils/sampleLocations";
+// import { ADDRESS_API } from "../../utils/constants";
 import { getLocation } from "../../utils/locationSlice";
 
 const LocationConfirmation = () => {
@@ -14,30 +15,46 @@ const LocationConfirmation = () => {
     useLocationAPI(searchQuery, setSearchData);
   };
 
-  const fetchAddress = async (place_id) => {
-    try {
-      const address = await fetch(ADDRESS_API + place_id);
-      if (!address.ok) {
-        const error = address.status;
-        throw new Error(error);
-      } else {
-        const { data } = await address.json();
-        // console.log("ADDRESS: ", data);
+  const fetchAddress = (place_id) => {
+    const place = getLocationById(place_id);
+    if (!place) return;
 
-        dispatch(
-          getLocation({
-            city: data[0]?.address_components[0]?.short_name,
-            lat: data[0]?.geometry?.location?.lat,
-            lng: data[0]?.geometry?.location?.lng,
-            address: data[0]?.formatted_address,
-          })
-        );
-        window.location.reload();
-      }
-    } catch (err) {
-      console.log("Error while fetching location data.", err);
-    }
+    dispatch(
+      getLocation({
+        city: place.city,
+        lat: place.lat,
+        lng: place.lng,
+        address: place.description,
+      }),
+    );
+    window.location.reload();
   };
+
+  // Old version, used Swiggy's address-recommend API (now returns 404):
+  // const fetchAddress = async (place_id) => {
+  //   try {
+  //     const address = await fetch(ADDRESS_API + place_id);
+  //     if (!address.ok) {
+  //       const error = address.status;
+  //       throw new Error(error);
+  //     } else {
+  //       const { data } = await address.json();
+  //       // console.log("ADDRESS: ", data);
+  //
+  //       dispatch(
+  //         getLocation({
+  //           city: data[0]?.address_components[0]?.short_name,
+  //           lat: data[0]?.geometry?.location?.lat,
+  //           lng: data[0]?.geometry?.location?.lng,
+  //           address: data[0]?.formatted_address,
+  //         })
+  //       );
+  //       window.location.reload();
+  //     }
+  //   } catch (err) {
+  //     console.log("Error while fetching location data.", err);
+  //   }
+  // };
 
   return (
     <div className=" top-0 left-36">

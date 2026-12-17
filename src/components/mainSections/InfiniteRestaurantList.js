@@ -25,7 +25,7 @@ const InfiniteRestaurantList = () => {
         lat +
         "&lng=" +
         lng +
-        "&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING"
+        "&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING",
     );
     const json = await response.json();
     setLocalData([
@@ -54,6 +54,7 @@ const InfiniteRestaurantList = () => {
                 <Link
                   key={restaurant.info.id}
                   to={"/browse/restaurants/" + restaurant.info.id}
+                  state={{ info: restaurant.info }}
                 >
                   {restaurant.info.aggregatedDiscountInfoV3 ? (
                     <RestaurantCardOffer resData={restaurant} />
